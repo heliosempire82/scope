@@ -238,8 +238,6 @@ github.com/json-iterator/go
 # github.com/k-sone/critbitgo v1.2.0
 ## explicit
 github.com/k-sone/critbitgo
-# github.com/konsorten/go-windows-terminal-sequences v1.0.1
-github.com/konsorten/go-windows-terminal-sequences
 # github.com/kr/logfmt v0.0.0-20140226030751-b84e30acd515
 github.com/kr/logfmt
 # github.com/kr/pretty v0.1.0
@@ -343,7 +341,7 @@ github.com/russross/blackfriday
 # github.com/shurcooL/sanitized_anchor_name v0.0.0-20150822220530-244f5ac324cb
 ## explicit
 github.com/shurcooL/sanitized_anchor_name
-# github.com/sirupsen/logrus v1.4.2
+# github.com/sirupsen/logrus v1.8.3
 ## explicit
 github.com/sirupsen/logrus
 github.com/sirupsen/logrus/hooks/test
@@ -356,7 +354,7 @@ github.com/spf13/cobra
 # github.com/spf13/pflag v1.0.1-0.20171106142849-4c012f6dcd95
 ## explicit
 github.com/spf13/pflag
-# github.com/stretchr/testify v1.4.0
+# github.com/stretchr/testify v1.7.0
 ## explicit
 github.com/stretchr/testify/assert
 # github.com/tinylib/msgp v1.1.2
@@ -467,8 +465,9 @@ golang.org/x/oauth2/internal
 # golang.org/x/sync v0.0.0-20190911185100-cd5d95a43a6e
 ## explicit
 golang.org/x/sync/errgroup
-# golang.org/x/sys v0.0.0-20200122134326-e047566fdf82
+# golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8
 ## explicit
+golang.org/x/sys/internal/unsafeheader
 golang.org/x/sys/unix
 golang.org/x/sys/windows
 # golang.org/x/text v0.3.1-0.20171227012246-e19ae1496984
@@ -547,6 +546,8 @@ google.golang.org/grpc/tap
 gopkg.in/inf.v0
 # gopkg.in/yaml.v2 v2.2.5
 gopkg.in/yaml.v2
+# gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c
+gopkg.in/yaml.v3
 # k8s.io/api v0.0.0-20181204000039-89a74a8d264d
 ## explicit
 k8s.io/api/admission/v1beta1
@@ -704,8 +705,8 @@ k8s.io/client-go/util/retry
 ## explicit
 k8s.io/klog
 # k8s.io/kube-openapi v0.0.0-20180108222231-a07b7bbb58e7
-k8s.io/kube-openapi/pkg/util/proto
 ## explicit
+k8s.io/kube-openapi/pkg/util/proto
 # k8s.io/kubernetes v1.13.0
 ## explicit
 k8s.io/kubernetes/pkg/kubectl/describe
